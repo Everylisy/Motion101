@@ -1,5 +1,9 @@
 function App() {
-  return <div>App</div>;
+  return (
+    <>
+      <div>Motion101</div>
+    </>
+  );
 }
 
 export default App;

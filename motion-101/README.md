@@ -1,1 +1,1 @@
-# Motion101 With Figma & React
+# Motion101 with Framer & React
